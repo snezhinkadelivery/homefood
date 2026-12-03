@@ -16,7 +16,7 @@ const STATUS_MESSAGES: Record<string, (num: string, phone: string) => string> = 
     `🚚 Ваш заказ ${num} в пути!\n\nОжидайте доставку в течение 24 часов.\n\nПо вопросам доставки: ${phone}`,
 
   completed: (num) =>
-    `📦 Заказ ${num} доставлен!\n\nСпасибо что выбрали HomeFood 🏠\nПриятного аппетита!`,
+    `📦 Заказ ${num} доставлен!\n\nСпасибо, что выбрали «Снежинку» ❄️\nПриятного аппетита!`,
 };
 
 export async function sendStatusNotification(orderId: number, status: string): Promise<void> {

@@ -42,13 +42,13 @@ function LoginContent() {
       <div className="w-full max-w-sm rounded-2xl bg-white p-8 shadow-lg">
         <div className="flex flex-col items-center">
           <Image
-            src="/logo.jpeg"
-            alt="HomeFood"
+            src="/logo2.jpg"
+            alt="Снежинка"
             width={72}
             height={72}
             className="h-18 w-18 rounded-2xl object-cover"
           />
-          <h1 className="mt-4 text-xl font-bold text-[#1E293B]">HomeFood CRM</h1>
+          <h1 className="mt-4 text-xl font-bold text-[#1E293B]">Снежинка CRM</h1>
           <p className="mt-1 text-sm text-[#64748B]">Админ-панель</p>
         </div>
 

@@ -22,7 +22,7 @@ export async function startHandler(ctx: Context): Promise<void> {
   const tmaUrl = process.env.TMA_URL || '';
 
   await ctx.reply(
-    'Добро пожаловать в HomeFood! 🏠\n\nДомашняя еда с доставкой по Корее.\nСвежие блюда прямо к вашей двери 🚀',
+    'Добро пожаловать в «Снежинку»! ❄️\n\nДомашние блюда с заботой и доставкой по Корее.\nВыберите меню и оформите заказ 🚀',
     tmaUrl
       ? {
           reply_markup: {

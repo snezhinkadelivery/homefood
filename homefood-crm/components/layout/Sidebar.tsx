@@ -20,14 +20,14 @@ export function Sidebar({ onNavigate }: { onNavigate?: () => void }) {
     <aside className="flex h-full w-60 shrink-0 flex-col bg-[#1E293B] text-[#94A3B8]">
       <div className="flex items-center gap-3 border-b border-white/5 px-5 py-5">
         <Image
-          src="/logo.jpeg"
-          alt="HomeFood"
+          src="/logo2.jpg"
+          alt="Снежинка"
           width={40}
           height={40}
-          className="h-10 w-10 rounded-lg object-cover"
+          className="h-10 w-10 rounded-lg bg-white object-contain"
         />
         <div className="leading-tight">
-          <p className="text-base font-bold text-white">HomeFood</p>
+          <p className="text-base font-bold text-white">Снежинка</p>
           <p className="text-[11px] uppercase tracking-wider text-[#94A3B8]">CRM</p>
         </div>
       </div>
@@ -62,7 +62,7 @@ export function Sidebar({ onNavigate }: { onNavigate?: () => void }) {
       </nav>
 
       <div className="border-t border-white/5 px-5 py-3 text-[11px] text-[#64748B]">
-        HomeFood CRM v1.0
+        Снежинка CRM v1.0
       </div>
     </aside>
   );

@@ -9,8 +9,13 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: 'HomeFood CRM',
-  description: 'Админ-панель HomeFood',
+  title: 'Снежинка CRM',
+  description: 'Админ-панель «Снежинка»',
+  icons: {
+    icon: '/logo2.jpg',
+    shortcut: '/logo2.jpg',
+    apple: '/logo2.jpg',
+  },
 };
 
 export default function RootLayout({

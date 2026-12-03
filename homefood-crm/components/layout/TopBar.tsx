@@ -29,7 +29,7 @@ export function TopBar() {
             />
           </svg>
         </button>
-        <span className="text-sm font-bold text-[#1E293B]">HomeFood CRM</span>
+        <span className="text-sm font-bold text-[#1E293B]">Снежинка CRM</span>
         <button
           type="button"
           onClick={onLogout}

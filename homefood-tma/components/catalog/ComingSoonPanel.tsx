@@ -19,7 +19,7 @@ export function ComingSoonPanel({ onOpenActive }: Props) {
             Реторт скоро вернётся
           </h2>
           <p className="mt-2 text-sm font-medium leading-5 text-white/90">
-            Мы обновляем меню готовых блюд. Сейчас доступна заморозка HomeFood:
+            Мы обновляем меню готовых блюд. Сейчас доступны блюда из заморозки «Снежинка»:
             удобно хранить, быстро разогреть, вкус как дома.
           </p>
         </div>

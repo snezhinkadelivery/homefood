@@ -1,5 +1,5 @@
 -- =============================================================
--- HomeFood — схема базы данных Supabase
+-- Снежинка — схема базы данных Supabase
 -- =============================================================
 
 -- =============================================================
@@ -177,27 +177,31 @@ INSERT INTO menu_items (category_id, name, price, image_url, is_active, sort_ord
 
 -- Активные блюда — Первые блюда Заморозка (category_id = 4)
 INSERT INTO menu_items (category_id, name, price, image_url, is_active, sort_order) VALUES
-  (4, 'Шурпа',             9000, 'frozen/shurpa.jpeg',           TRUE, 1),
-  (4, 'Борщ домашний',     9000, 'frozen/borsh-domashniy.jpeg',  TRUE, 2),
-  (4, 'Харчо',             9000, 'frozen/harcho.jpeg',           TRUE, 3),
-  (4, 'Сиряктямури',       9000, 'frozen/siryaktyamuri.jpeg',    TRUE, 4),
-  (4, 'Грибной крем-суп',  9000, 'frozen/gribnoy-krem-sup.jpeg', TRUE, 5),
-  (4, 'Тыквенный крем-суп', 9000, 'frozen/tykvennyy-krem-sup..jpeg', TRUE, 6),
-  (4, 'Пуктяй',            9000, 'frozen/pyktyai.jpeg',          TRUE, 7),
-  (4, 'Солянка',           9000, 'frozen/solyanka.jpeg',         TRUE, 8);
+  (4, 'Борщ домашний', 9000, 'frozen2/borsh.jpg',    TRUE, 1),
+  (4, 'Харчо',         9000, 'frozen2/harcho.jpg',   TRUE, 2),
+  (4, 'Шурпа',         9000, 'frozen2/shurpa.jpg',   TRUE, 3),
+  (4, 'Солянка',       9000, 'frozen2/solyanka.jpg', TRUE, 4);
 
 -- Активные блюда — Вторые блюда Заморозка (category_id = 5)
 INSERT INTO menu_items (category_id, name, price, image_url, is_active, sort_order) VALUES
-  (5, 'Бефстроганов с гречневой кашей',    10000, 'frozen/befstroganov-grechka.jpeg', TRUE,  1),
-  (5, 'Бефстроганов с рисом',              10000, 'frozen/befstroganov-ris.jpeg',     TRUE,  2),
-  (5, 'Бефстроганов с картофельным пюре',  10000, 'frozen/befstroganov-pyure.jpeg',   TRUE,  3),
-  (5, 'Плов',                              10000, 'frozen/plov.jpeg',                 TRUE,  4),
-  (5, 'Котлеты с картофельным пюре',       10000, 'frozen/kotlety-pyure.jpeg',        TRUE,  5),
-  (5, 'Котлеты с рисом',                   10000, 'frozen/kotlety-ris.jpeg',          TRUE,  6),
-  (5, 'Котлеты с гречневой кашей',         10000, 'frozen/kotlety-grechka.jpeg',      TRUE,  7),
-  (5, 'Гуляш с рисом',                     10000, 'frozen/gulyash-ris.jpeg',          TRUE,  8),
-  (5, 'Гуляш с картофельным пюре',         10000, 'frozen/gulyash-pyure.jpeg',        TRUE,  9),
-  (5, 'Гуляш с гречневой кашей',           10000, 'frozen/gulyash-grechka.jpeg',      TRUE, 10);
+  (5, 'Бефстроганов',        10000, 'frozen2/befstroganov.jpg',      TRUE,  1),
+  (5, 'Бешбармак',           10000, 'frozen2/beshbarmak.jpg',        TRUE,  2),
+  (5, 'Блинчики с мясом',    10000, 'frozen2/blinchiki_myaso.jpg',   TRUE,  3),
+  (5, 'Блинчики с творогом', 10000, 'frozen2/blinchiki_tvorog.jpg',  TRUE,  4),
+  (5, 'Паста Болоньезе',     10000, 'frozen2/bolonez.jpg',           TRUE,  5),
+  (5, 'Гуляш',               10000, 'frozen2/gylyash.jpg',           TRUE,  6),
+  (5, 'Хинкали',             10000, 'frozen2/hinkali.jpg',           TRUE,  7),
+  (5, 'Котлеты говяжьи',     10000, 'frozen2/kotleti_govyadina.jpg', TRUE,  8),
+  (5, 'Котлеты куриные',     10000, 'frozen2/kotleti_kyriza.jpg',    TRUE,  9),
+  (5, 'Котлеты свиные',      10000, 'frozen2/kotleti_svinina.jpg',   TRUE, 10),
+  (5, 'Лагман',              10000, 'frozen2/lagman.jpg',            TRUE, 11),
+  (5, 'Манты',               10000, 'frozen2/manti.jpg',             TRUE, 12),
+  (5, 'Пельмени',            10000, 'frozen2/pelmeni.jpg',           TRUE, 13),
+  (5, 'Самса',               10000, 'frozen2/samsa.jpg',             TRUE, 14),
+  (5, 'Сырники',             10000, 'frozen2/sirniki.jpg',           TRUE, 15),
+  (5, 'Тефтели',             10000, 'frozen2/tefteli.jpg',           TRUE, 16),
+  (5, 'Вареники',            10000, 'frozen2/vareniki.jpg',          TRUE, 17),
+  (5, 'Запеканка',           10000, 'frozen2/zapekanka.jpg',         TRUE, 18);
 
 -- Неактивные — Первые блюда (category_id = 1)
 INSERT INTO menu_items (category_id, name, price, image_url, is_active, sort_order) VALUES

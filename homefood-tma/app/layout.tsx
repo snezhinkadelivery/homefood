@@ -18,8 +18,13 @@ export const viewport: Viewport = {
 };
 
 export const metadata: Metadata = {
-  title: "HomeFood — домашняя еда с доставкой",
-  description: "Доставка готовых домашних блюд по Корее",
+  title: "Снежинка — заморозка с заботой",
+  description: "Домашние замороженные блюда с заботой",
+  icons: {
+    icon: "/images/logo2.jpg",
+    shortcut: "/images/logo2.jpg",
+    apple: "/images/logo2.jpg",
+  },
 };
 
 export default function RootLayout({

@@ -30,7 +30,7 @@ app.use(express.json());
 
 // Health check — без авторизации
 app.get('/health', (_req: Request, res: Response) => {
-  res.json({ status: 'ok', bot: 'HomeFood' });
+  res.json({ status: 'ok', bot: 'Снежинка' });
 });
 
 // Webhook — без авторизации (проверяет Telegram по токену в URL)

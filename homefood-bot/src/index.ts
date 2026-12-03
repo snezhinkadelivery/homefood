@@ -38,7 +38,7 @@ async function main(): Promise<void> {
   // 3. Запустить cron отзывов
   startReviewCron();
 
-  console.log('HomeFood Bot started 🏠');
+  console.log('Снежинка Bot started ❄️');
 }
 
 main().catch((err) => {

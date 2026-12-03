@@ -19,7 +19,7 @@ export function EmptyCategoryState({ categoryName }: Props) {
         <p className="mt-2 text-sm leading-5 text-[#64748B]">
           {isSauces
             ? 'Мы добавим их в меню чуть позже. Пока можно выбрать супы и вторые блюда из заморозки.'
-            : 'Загляните в другие категории HomeFood.'}
+            : 'Загляните в другие категории.'}
         </p>
       </div>
     </div>
